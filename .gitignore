@@ -1,0 +1,16 @@
+# Derleme çıktıları
+build/
+*.o
+*.exe
+os_project
+
+# Büyük ham loglar ve geçici arşivler
+logs/*.log
+*.zip
+
+# IDE ve sistem dosyaları
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

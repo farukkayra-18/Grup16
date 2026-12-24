@@ -1,0 +1,80 @@
+﻿[     1.05 ms] [SISTEM  ] Simulasyon baslatiliyor (3 uretici, 3 tuketici, sure: 20 sn).
+[     1.54 ms] [MONITOR ] Kilitlenme tespit modulu baslatildi (kontrol araligi: 100 ms).
+[     1.72 ms] [URETICI ] P1 baslatildi -> hedef tampon: A, aralik: 2 ms.
+[     1.88 ms] [URETICI ] P2 baslatildi -> hedef tampon: A, aralik: 3 ms.
+[     1.99 ms] [TUKETICI] C3 baslatildi -> girdi: B, cikti: A, islem suresi: 2 ms.
+[     2.07 ms] [TUKETICI] C1 baslatildi -> girdi: A, islem suresi: 2 ms.
+[     2.15 ms] [TUKETICI] C2 baslatildi -> girdi: B, islem suresi: 3 ms.
+[     2.27 ms] [URETICI ] P3 baslatildi -> hedef tampon: B, aralik: 2 ms.
+[     7.75 ms] [SYNC    ] Is parcacigi P3, B_mutex kilidini aldi.
+[     7.75 ms] [SYNC    ] Is parcacigi P2, A_mutex kilidini aldi.
+[     7.81 ms] [SYNC    ] Is parcacigi P3, B_mutex kilidini birakti (doluluk: 1/12).
+[     7.90 ms] [SYNC    ] Is parcacigi P1, A_mutex kilidini aldi.
+[     7.87 ms] [SYNC    ] Is parcacigi P2, A_mutex kilidini birakti (doluluk: 1/22).
+[     7.94 ms] [URETIM  ] Uretici P3 -> B tamponuna oge ekledi: 30001
+[     7.93 ms] [SYNC    ] Is parcacigi P1, A_mutex kilidini birakti (doluluk: 2/22).
+[     7.95 ms] [SYNC    ] Is parcacigi C3, B_mutex kilidini aldi.
+[     8.11 ms] [SYNC    ] Is parcacigi C3, B_mutex kilidini birakti (doluluk: 0/12).
+[     8.15 ms] [TUKETIM ] Tuketici C3 <- B tamponundan oge aldi: 30001
+[     8.00 ms] [URETIM  ] Uretici P2 -> A tamponuna oge ekledi: 20001
+[     8.01 ms] [SYNC    ] Is parcacigi C1, A_mutex kilidini aldi.
+[     8.25 ms] [SYNC    ] Is parcacigi C1, A_mutex kilidini birakti (doluluk: 1/22).
+[     8.27 ms] [TUKETIM ] Tuketici C1 <- A tamponundan oge aldi: 20001
+[     8.06 ms] [URETIM  ] Uretici P1 -> A tamponuna oge ekledi: 10001
+[    23.23 ms] [SYNC    ] Is parcacigi P3, B_mutex kilidini aldi.
+[    23.23 ms] [SYNC    ] Is parcacigi C3, A_mutex kilidini aldi.
+[    23.34 ms] [SYNC    ] Is parcacigi C3, A_mutex kilidini birakti (doluluk: 2/22).
+[    23.37 ms] [URETIM  ] Tuketici C3 -> A tamponuna islenmis oge ekledi: 30002
+[    23.37 ms] [SYNC    ] Is parcacigi C1, A_mutex kilidini aldi.
+[    23.29 ms] [SYNC    ] Is parcacigi P3, B_mutex kilidini birakti (doluluk: 1/12).
+[    23.43 ms] [SYNC    ] Is parcacigi C1, A_mutex kilidini birakti (doluluk: 1/22).
+[    23.46 ms] [SYNC    ] Is parcacigi C2, B_mutex kilidini aldi.
+[    23.44 ms] [URETIM  ] Uretici P3 -> B tamponuna oge ekledi: 30002
+[    23.44 ms] [SYNC    ] Is parcacigi P2, A_mutex kilidini aldi.
+[    23.49 ms] [SYNC    ] Is parcacigi C2, B_mutex kilidini birakti (doluluk: 0/12).
+[    23.56 ms] [SYNC    ] Is parcacigi P1, A_mutex kilidini aldi.
+[    23.58 ms] [TUKETIM ] Tuketici C2 <- B tamponundan oge aldi: 30002
+[    23.55 ms] [SYNC    ] Is parcacigi P2, A_mutex kilidini birakti (doluluk: 2/22).
+[    23.65 ms] [URETIM  ] Uretici P2 -> A tamponuna oge ekledi: 20002
+[    23.46 ms] [TUKETIM ] Tuketici C1 <- A tamponundan oge aldi: 10001
+[    23.59 ms] [SYNC    ] Is parcacigi P1, A_mutex kilidini birakti (doluluk: 3/22).
+[    23.73 ms] [URETIM  ] Uretici P1 -> A tamponuna oge ekledi: 10002
+[    38.21 ms] [SYNC    ] Is parcacigi P2, A_mutex kilidini aldi.
+[    38.22 ms] [SYNC    ] Is parcacigi P3, B_mutex kilidini aldi.
+[    38.28 ms] [SYNC    ] Is parcacigi C1, A_mutex kilidini aldi.
+[    38.26 ms] [SYNC    ] Is parcacigi P2, A_mutex kilidini birakti (doluluk: 4/22).
+[    38.32 ms] [SYNC    ] Is parcacigi C1, A_mutex kilidini birakti (doluluk: 3/22).
+[    38.29 ms] [SYNC    ] Is parcacigi P3, B_mutex kilidini birakti (doluluk: 1/12).
+[    38.35 ms] [TUKETIM ] Tuketici C1 <- A tamponundan oge aldi: 30002
+[    38.37 ms] [URETIM  ] Uretici P3 -> B tamponuna oge ekledi: 30003
+[    38.33 ms] [URETIM  ] Uretici P2 -> A tamponuna oge ekledi: 20003
+[    38.39 ms] [SYNC    ] Is parcacigi P1, A_mutex kilidini aldi.
+[    38.46 ms] [SYNC    ] Is parcacigi P1, A_mutex kilidini birakti (doluluk: 4/22).
+[    38.49 ms] [URETIM  ] Uretici P1 -> A tamponuna oge ekledi: 10003
+[    38.39 ms] [SYNC    ] Is parcacigi C3, B_mutex kilidini aldi.
+[    38.53 ms] [SYNC    ] Is parcacigi C3, B_mutex kilidini birakti (doluluk: 0/12).
+[    38.56 ms] [TUKETIM ] Tuketici C3 <- B tamponundan oge aldi: 30003
+[    53.49 ms] [SYNC    ] Is parcacigi C3, A_mutex kilidini aldi.
+[    53.49 ms] [SYNC    ] Is parcacigi P3, B_mutex kilidini aldi.
+[    53.53 ms] [SYNC    ] Is parcacigi C3, A_mutex kilidini birakti (doluluk: 5/22).
+[    53.55 ms] [SYNC    ] Is parcacigi P3, B_mutex kilidini birakti (doluluk: 1/12).
+[    53.56 ms] [URETIM  ] Tuketici C3 -> A tamponuna islenmis oge ekledi: 30004
+[    53.59 ms] [URETIM  ] Uretici P3 -> B tamponuna oge ekledi: 30004
+[    53.61 ms] [SYNC    ] Is parcacigi P2, A_mutex kilidini aldi.
+[    53.60 ms] [SYNC    ] Is parcacigi C2, B_mutex kilidini aldi.
+[    53.73 ms] [SYNC    ] Is parcacigi P1, A_mutex kilidini aldi.
+[    53.75 ms] [SYNC    ] Is parcacigi C2, B_mutex kilidini birakti (doluluk: 0/12).
+[    53.76 ms] [SYNC    ] Is parcacigi P1, A_mutex kilidini birakti (doluluk: 7/22).
+[    53.77 ms] [TUKETIM ] Tuketici C2 <- B tamponundan oge aldi: 30004
+[    53.79 ms] [SYNC    ] Is parcacigi C1, A_mutex kilidini aldi.
+[    53.87 ms] [SYNC    ] Is parcacigi C1, A_mutex kilidini birakti (doluluk: 6/22).
+[    53.89 ms] [TUKETIM ] Tuketici C1 <- A tamponundan oge aldi: 20002
+[    53.71 ms] [SYNC    ] Is parcacigi P2, A_mutex kilidini birakti (doluluk: 6/22).
+[    53.95 ms] [URETIM  ] Uretici P2 -> A tamponuna oge ekledi: 20004
+[    53.80 ms] [URETIM  ] Uretici P1 -> A tamponuna oge ekledi: 10004
+[    68.59 ms] [SYNC    ] Is parcacigi P3, B_mutex kilidini aldi.
+[    68.62 ms] [SYNC    ] Is parcacigi P3, B_mutex kilidini birakti (doluluk: 1/12).
+[    68.63 ms] [SYNC    ] Is parcacigi P1, A_mutex kilidini aldi.
+[    68.75 ms] [SYNC    ] Is parcacigi P1, A_mutex kilidini birakti (doluluk: 7/22).
+[    68.72 ms] [SYNC    ] Is parcacigi C3, B_mutex kilidini aldi.
+[    68.78 ms] [SYNC    ] Is parcacigi P2, A_mutex kilidini aldi.
